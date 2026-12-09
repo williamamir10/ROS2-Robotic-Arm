@@ -1,10 +1,24 @@
 <?xml version="1.0"?>
 <package format="3">
-  <name>arm_control</name><version>0.0.1</version>
-  <description>Trajectory publisher, GUI and ROS-to-serial hardware bridge.</description>
-  <maintainer email="student@example.com">Student</maintainer><license>Apache-2.0</license>
+  <name>arm_control</name>
+  <version>0.0.1</version>
+  <description>Trajectory publisher, GUI, hardware bridge and autonomous pick-and-place.</description>
+
+  <maintainer email="williamamir2005@gmail.com">William</maintainer>
+  <license>Apache-2.0</license>
+
   <buildtool_depend>ament_python</buildtool_depend>
-  <exec_depend>rclpy</exec_depend><exec_depend>trajectory_msgs</exec_depend>
-  <exec_depend>sensor_msgs</exec_depend><exec_depend>python3-serial</exec_depend>
-  <export><build_type>ament_python</build_type></export>
+
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>arm_interfaces</exec_depend>
+  <exec_depend>geometry_msgs</exec_depend>
+  <exec_depend>action_msgs</exec_depend>
+  <exec_depend>control_msgs</exec_depend>
+  <exec_depend>trajectory_msgs</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
+  <exec_depend>python3-serial</exec_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
 </package>
