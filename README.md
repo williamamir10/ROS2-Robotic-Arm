@@ -53,38 +53,53 @@ Degrees of Freedom
 
 4. Workspace Structure
 
+```text
 dms_lab2_ws/
-├── src/
-│   ├── arm_description/
-│   │   ├── urdf/
-│   │   │   └── robot_arm.urdf.xacro
-│   │   ├── launch/
-│   │   │   └── simulation.launch.py
-│   │   ├── config/
-│   │   ├── rviz/
-│   │   └── worlds/
-│   │
-│   ├── arm_control/
-│   │   └── arm_control/
-│   │       ├── trajectory_demo.py
-│   │       ├── trajectory_gui.py
-│   │       ├── hardware_bridge.py
-│   │       ├── kinematics.py
-│   │       ├── pick_and_place_server.py
-│   │       └── test_cancel.py
-│   │
-│   └── arm_interfaces/
-│       ├── action/
-│       │   └── PickAndPlace.action
-│       ├── CMakeLists.txt
-│       └── package.xml
-│
 ├── firmware/
 │   └── arduino/
 │       └── arm_servos.ino
 │
-├── README.md
-└── .gitignore
+├── src/
+│   ├── arm_control/
+│   │   ├── arm_control/
+│   │   │   ├── __init__.py
+│   │   │   ├── hardware_bridge.py
+│   │   │   ├── kinematics.py
+│   │   │   ├── pick_and_place_server.py
+│   │   │   ├── test_cancel.py
+│   │   │   ├── trajectory_demo.py
+│   │   │   └── trajectory_gui.py
+│   │   ├── resource/
+│   │   │   └── arm_control
+│   │   ├── package.xml
+│   │   ├── setup.cfg
+│   │   └── setup.py
+│   │
+│   ├── arm_description/
+│   │   ├── config/
+│   │   │   └── ros2_controllers.yaml
+│   │   ├── launch/
+│   │   │   └── simulation.launch.py
+│   │   ├── rviz/
+│   │   │   └── arm.rviz
+│   │   ├── urdf/
+│   │   │   └── robot_arm.urdf.xacro
+│   │   ├── worlds/
+│   │   │   └── empty.sdf
+│   │   ├── CMakeLists.txt
+│   │   └── package.xml
+│   │
+│   └── arm_interfaces/
+│       ├── action/
+│       │   └── PickAndPlace.action
+│       ├── include/
+│       │   └── arm_interfaces/
+│       ├── src/
+│       ├── CMakeLists.txt
+│       └── package.xml
+│
+└── README.md
+```
 
 5. Build Instructions
 
